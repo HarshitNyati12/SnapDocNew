@@ -1,0 +1,6 @@
+{
+  "appId": "com.snapdoc.offlinepro",
+  "appName": "SnapDoc",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
