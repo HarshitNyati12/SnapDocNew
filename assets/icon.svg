@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8" />
+      <stop offset="50%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="1024" height="1024" rx="220" fill="url(#bgGrad)" />
+  
+  <rect x="230" y="190" width="460" height="580" rx="48" fill="#ffffff" fill-opacity="0.22" />
+  
+  <rect x="290" y="240" width="460" height="580" rx="48" fill="#ffffff" />
+  
+  <rect x="345" y="300" width="350" height="230" rx="28" fill="#e0e7ff" />
+  <circle cx="430" cy="375" r="32" fill="#4f46e5" />
+  <path d="M365 510 L465 405 L535 475 L590 420 L675 510 Z" fill="#4f46e5" />
+  
+  <rect x="345" y="570" width="240" height="26" rx="13" fill="#cbd5e1" />
+  <rect x="345" y="620" width="170" height="26" rx="13" fill="#cbd5e1" />
+  
+  <rect x="530" y="620" width="270" height="130" rx="36" fill="url(#accentGrad)" />
+  <text x="665" y="704" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="bold" fill="#ffffff" text-anchor="middle">PDF+</text>
+</svg>
